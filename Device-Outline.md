@@ -1,0 +1,1 @@
+device outline (buttons with legend explaining their functionality, relay outputs)
