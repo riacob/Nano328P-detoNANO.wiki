@@ -1,0 +1,1 @@
+device setup (phisical connection examples, distances...)
