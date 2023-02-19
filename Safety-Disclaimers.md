@@ -1,0 +1,2 @@
+- This device is not a toy, and shall not be used by children or laymen.
+- Do not leave the devices unattended and/or armed without intent to immediately command detonation.
