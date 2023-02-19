@@ -1,0 +1,1 @@
+device configuration (menus and settings)
